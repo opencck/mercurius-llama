@@ -1,0 +1,28 @@
+name: CI
+
+# Economical by design: one job, no model, no network, the image is not built here.
+# Changes only in *.md do not run it, superseded runs are cancelled.
+on:
+  push:
+    branches: [master]
+    paths-ignore: ['**.md']
+  pull_request:
+    branches: [master]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: shellcheck start.sh tests/test_start.sh
+      - run: sh tests/test_start.sh
