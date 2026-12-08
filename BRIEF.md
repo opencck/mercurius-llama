@@ -1,6 +1,6 @@
 # BRIEF — mercurius-llama
 
-Локальные модели владельца: `llama-server` из llama.cpp за API OpenAI на самом сервере. Необязательный модуль
+Локальные модели владельца агента: `llama-server` из llama.cpp за API OpenAI на самом сервере. Необязательный модуль
 Меркурия (`services/llama/`, профиль compose `llama`); провайдер в приложении — `llamacpp:`
 ([Локальные модели](../../brief/models.md#локальные-модели)).
 
