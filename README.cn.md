@@ -38,7 +38,7 @@ docker run -d -e LLAMA_TOKEN=$(openssl rand -hex 24) -v ./models:/models -p 127.
 ```
 
 在 Mercurius 中它是 compose 配置 `llama`（默认关闭）：把 `llama` 加入 `COMPOSE_PROFILES` 并设置 `LLAMA_TOKEN`，
-智能体就会有提供商 `llamacpp:`（不按调用计费，只占用服务器内存）。
+智能体就会有提供方 `llamacpp:`（不按调用计费，只占用服务器内存）。
 
 镜像仅使用 CPU。Q4 量化的 4B 模型在默认窗口下约需 3.5 GB 内存；更大的模型、更宽的窗口或更多并发请求需要更多内存。
 

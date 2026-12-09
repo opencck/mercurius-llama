@@ -4,7 +4,7 @@
 
 Локальные языковые модели на самой машине: `llama-server` из [llama.cpp](https://github.com/ggml-org/llama.cpp) за
 API OpenAI (Chat Completions с вызовами инструментов), так что ни один запрос не уходит с сервера. Необязательный
-сервис [Меркурия](https://github.com/opencck/mercurius); годится и отдельно — любому клиенту API OpenAI.
+сервис [Меркуриуса (Меркурия)](https://github.com/opencck/mercurius); годится и отдельно — любому клиенту API OpenAI.
 
 ## API
 
@@ -35,7 +35,7 @@ docker build -t mercurius-llama .
 docker run -d -e LLAMA_TOKEN=$(openssl rand -hex 24) -v ./models:/models -p 127.0.0.1:8080:8080 mercurius-llama
 ```
 
-В Меркурии это профиль compose `llama` (по умолчанию выключен): добавить `llama` в `COMPOSE_PROFILES` и задать
+В Меркуриусе это профиль compose `llama` (по умолчанию выключен): добавить `llama` в `COMPOSE_PROFILES` и задать
 `LLAMA_TOKEN`; у агента появится провайдер `llamacpp:` (за вызов не платится — только память сервера).
 
 Образ работает на процессоре. Модели 4B в Q4 с окном по умолчанию нужно около 3,5 ГБ оперативной памяти; модели больше, окну
