@@ -6,7 +6,7 @@
 
 在本机运行的本地语言模型：[llama.cpp](https://github.com/ggml-org/llama.cpp) 的 `llama-server`，提供 OpenAI API
 （支持工具调用的 Chat Completions），请求不会离开服务器。它是 [Mercurius](https://github.com/opencck/mercurius)
-的可选模块，也可以单独供任何 OpenAI API 客户端使用。
+的可选服务，也可以单独供任何 OpenAI API 客户端使用。
 
 ## API
 

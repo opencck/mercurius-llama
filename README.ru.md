@@ -4,7 +4,7 @@
 
 Локальные языковые модели на самой машине: `llama-server` из [llama.cpp](https://github.com/ggml-org/llama.cpp) за
 API OpenAI (Chat Completions с вызовами инструментов), так что ни один запрос не уходит с сервера. Необязательный
-модуль [Меркурия](https://github.com/opencck/mercurius); годится и отдельно — любому клиенту API OpenAI.
+сервис [Меркурия](https://github.com/opencck/mercurius); годится и отдельно — любому клиенту API OpenAI.
 
 ## API
 

@@ -3,7 +3,7 @@
 # mercurius-llama
 
 Local language models on the machine itself: [llama.cpp](https://github.com/ggml-org/llama.cpp)'s `llama-server`
-behind the OpenAI API (Chat Completions with tool calls), so no request leaves the host. It is an optional module of
+behind the OpenAI API (Chat Completions with tool calls), so no request leaves the host. It is an optional service of
 [Mercurius](https://github.com/opencck/mercurius) and can be used on its own by any client of the OpenAI API.
 
 ## API
